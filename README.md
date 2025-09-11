@@ -6,4 +6,6 @@
  signatures that preserve Jaccard similarity and makes it possible to locate likely matches without
  checking every pair explicitly.
 
+This Jupyter notebook is fully functional in Google Colab, just fill API key and username.
+
  data: https://www.kaggle.com/datasets/mohamedbakhet/amazon-books-reviews

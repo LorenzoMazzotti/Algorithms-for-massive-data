@@ -1,4 +1,4 @@
-#Finding Similar Book Reviews with Jaccard Similarity and MinHash LSH
+##Finding Similar Book Reviews with Jaccard Similarity and MinHash LSH
  
  This project represent each review as a set of words and use the Jaccard similarity to quantify
  overlap. To avoid quadratic costs, the system relies on MinHash LSH, which produces compact
